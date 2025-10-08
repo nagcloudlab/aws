@@ -1,0 +1,4 @@
+com/example/todos_service/TodosServiceApplication.class
+com/example/todos_service/TodoRepository.class
+com/example/todos_service/Todo.class
+com/example/todos_service/TodoController.class
